@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "powerstation",
+  "displayName": "PowerStation",
+  "description": "Live transmission (OASIS), power price, deal, e-tag and FERC market data for energy traders, schedulers and originators, with your own PowerStation sign-in.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which of my transmission requests are confirmed for next week, and on which paths?",
+    "What was the average on-peak day-ahead LMP at SP15 last month?",
+    "Who bought power at the Four Corners delivery point last quarter, and at what average price?"
+  ],
+  "author": {
+    "name": "Power Systems Operations, Inc.",
+    "email": "support@powersysops.com",
+    "url": "https://www.powerstationplatform.com"
+  },
+  "homepage": "https://www.powerstationplatform.com/crystalball/mcp-server",
+  "repository": "https://github.com/Power-Station-Platform/powerstation-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "energy",
+    "power trading",
+    "transmission",
+    "OASIS",
+    "LMP",
+    "FERC",
+    "e-tag",
+    "scheduling"
+  ]
+}
