@@ -1,6 +1,46 @@
 # PowerStation
 
-PowerStation is software for energy traders, schedulers and originators in the North American wholesale power markets. This plugin connects Antigravity to the PowerStation MCP server, so the agent answers from live PowerStation data, as you and within your own PowerStation permissions.
+PowerStation is software for energy traders, schedulers and originators in the North American wholesale power markets. The PowerStation MCP server lets your AI assistant answer from live PowerStation data, as you and within your own PowerStation permissions.
+
+This repository holds the connection details and the PowerStation plugin for Google Antigravity. The server itself is hosted by PowerStation; there is nothing to install or run.
+
+**Server URL:** `https://mcp.powerstationplatform.com/mcp`
+
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_PowerStation-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=powerstation&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.powerstationplatform.com%2Fmcp%22%7D)
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=powerstation&config=eyJ1cmwiOiJodHRwczovL21jcC5wb3dlcnN0YXRpb25wbGF0Zm9ybS5jb20vbWNwIn0=)
+[![PowerStation MCP connector on Glama](https://glama.ai/mcp/connectors/com.powerstationplatform/powerstation/badges/score.svg)](https://glama.ai/mcp/connectors/com.powerstationplatform/powerstation)
+
+## Get started
+
+1. **Create a free PowerStation account** at [powerstationplatform.com](https://www.powerstationplatform.com/?utm_source=github&utm_medium=readme&utm_campaign=mcp).
+2. **Add the server to your AI client** (below).
+3. **Ask a question.** The first time a tool runs, your client opens the PowerStation sign-in page. Sign in with your own account.
+
+Some tools are free with an account. Others need a PowerStation subscription (Pro Trader or Enterprise) or a product permission. A tool your account cannot use returns a short "access required" message.
+
+## Add the server to your AI client
+
+| Client | How |
+| --- | --- |
+| **Claude** (claude.ai, Claude Desktop) | Settings > Connectors > Add custom connector. Paste the server URL. |
+| **Claude Code** | `claude mcp add --transport http powerstation https://mcp.powerstationplatform.com/mcp` |
+| **Google Antigravity** | Install this repository as a plugin, or add the server URL to `mcp_config.json`. |
+| **VS Code** (GitHub Copilot) | Click the "Install in VS Code" button above. |
+| **Cursor** | Click the "Add to Cursor" button above. |
+| **Microsoft Copilot Studio** | Add an MCP tool with the server URL and "OAuth 2.0 > Dynamic discovery". A certified Microsoft connector is in review. |
+| **Other MCP clients** | Any client that supports remote MCP servers (Streamable HTTP) with OAuth sign-in. |
+
+For clients that read an `mcp.json` file:
+
+```json
+{
+  "mcpServers": {
+    "powerstation": {
+      "url": "https://mcp.powerstationplatform.com/mcp"
+    }
+  }
+}
+```
 
 ## What you can ask
 
@@ -11,20 +51,30 @@ PowerStation is software for energy traders, schedulers and originators in the N
 - **Origination:** public FERC Electric Quarterly Report data (organizations, contracts, transaction and capacity price summaries), buyers at a delivery point, new players in a region, and public RFPs.
 - **Support:** raise a PowerStation support ticket from the chat.
 
-## Before you start
+Example questions:
 
-- You need a PowerStation account. Sign up at https://www.powerstationplatform.com.
-- Some tools are free with an account. Others need a PowerStation subscription (Pro Trader or Enterprise) or a product permission. A tool your account cannot use returns a short "access required" message.
+- "Which of my transmission requests are confirmed for next week, and on which paths?"
+- "What was the average on-peak day-ahead LMP at SP15 last month?"
+- "Who bought power at the Four Corners delivery point last quarter, and at what average price?"
 
 ## Sign-in
 
-The first time a tool runs, Antigravity opens the PowerStation sign-in page. Sign in with your own PowerStation account. Antigravity registers itself with PowerStation (OAuth 2.1 with PKCE); there is no key to copy and no shared account.
+Your client registers itself with PowerStation (OAuth 2.1 with PKCE). There is no API key to copy and no shared account. Each person signs in as themselves and sees only what their PowerStation account allows.
 
 ## Safety
 
-Tools that change data are marked, so the agent asks before it acts. A transmission reservation is a real market action on OASIS; the agent previews it and repeats the details back before it submits. Read-only tools never change anything.
+Tools that change data are marked, so the assistant asks before it acts. A transmission reservation is a real market action on OASIS; the assistant previews it and repeats the details back before it submits. Read-only tools never change anything.
+
+## Try it on Glama
+
+The [PowerStation connector page on Glama](https://glama.ai/mcp/connectors/com.powerstationplatform/powerstation) lets you browse the server's tools and check its quality score before you add it to your client.
+
+## Learn more
+
+- Documentation: https://www.powerstationplatform.com/crystalball/mcp-server
+- Official MCP Registry entry: `com.powerstationplatform/powerstation`
 
 ## Privacy and support
 
 - Privacy policy: https://www.termsfeed.com/live/f1ac739e-1c87-4c6c-b87f-88f99e969b7c
-- Support: support@powersysops.com, or ask the agent to raise a support ticket.
+- Support: support@powersysops.com, or ask the assistant to raise a support ticket.
