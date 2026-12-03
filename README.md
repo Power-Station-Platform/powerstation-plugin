@@ -59,7 +59,7 @@ On Claude Code versions before 2.1.275, add the marketplace first:
 
 The plugin adds the PowerStation MCP server and the `powerstation-desk` skill. The skill tells Claude which tool answers a desk question and that it must preview and confirm any transmission action before it submits it. The plugin runs no local code; it connects only to `mcp.powerstationplatform.com`.
 
-**For company administrators:** to make Claude Code suggest PowerStation to your developers when their work touches OASIS, ISO price or FERC data, add this marketplace to your managed settings:
+**For company administrators:** to make Claude Code suggest PowerStation to your developers when their work touches transmission, power price or FERC data, add this marketplace to your managed settings:
 
 ```json
 {
@@ -72,20 +72,31 @@ The plugin adds the PowerStation MCP server and the `powerstation-desk` skill. T
 }
 ```
 
+## Why data teams use it
+
+If you build reports, models or tools for a power trading desk, you usually collect the data yourself. Transmission capacity is posted on the websites of dozens of transmission providers. Prices come from eight grid operators, each with its own API, format and sign-in. FERC sales data comes in large quarterly files. Most of the work is collecting and cleaning, not analysis.
+
+PowerStation already collects, cleans and stores this data. Connect your AI assistant to PowerStation, and the assistant gets the data for you in one consistent form, under your own account. For example, you can tell Claude Code:
+
+- "Build a chart of last month's day-ahead and real-time prices at SP15 and NP15, and show the hours where they differed by more than $20."
+- "Write a morning report of our confirmed transmission for the next seven days, path by path."
+- "List the companies that bought power at the Four Corners delivery point last quarter, with their average prices."
+- "Summarize our deals that deliver next month, by counterparty and delivery point."
+
+Claude Code then writes the code and calls PowerStation for the data. You do not write a scraper or an API client for each source.
+
 ## What you can ask
 
-- **Transmission (OASIS):** search transmission service requests across about 60 providers, read one request, list your own requests and long-term book, check posted available capacity, find capacity into a delivery point, list posted paths and offerings. With the right permission and your explicit request: reserve, confirm or withdraw a transmission request.
-- **Trans Hub:** list your triggers; turn a trigger on or off.
-- **Power prices:** hourly day-ahead and real-time LMPs for PJM, MISO, SPP, ERCOT, CAISO, NYISO, ISO-NE and IESO interties, or their daily and monthly averages.
-- **Deal Rizz (read only):** search and read your company's deals, audit book hierarchies, search schedules and e-tags.
-- **Origination:** public FERC Electric Quarterly Report data (organizations, contracts, transaction and capacity price summaries), buyers at a delivery point, new players in a region, and public RFPs.
-- **Support:** raise a PowerStation support ticket from the chat.
-
-Example questions:
-
-- "Which of my transmission requests are confirmed for next week, and on which paths?"
-- "What was the average on-peak day-ahead LMP at SP15 last month?"
-- "Who bought power at the Four Corners delivery point last quarter, and at what average price?"
+- **Transmission capacity and reservations.** Transmission providers post how much capacity is available on each path, and companies send them requests to reserve it. PowerStation reads these postings and requests from about 60 North American transmission providers. You can:
+  - search transmission requests by provider, path, date and status;
+  - list your own company's requests and its long-term reservations;
+  - check the available capacity on a path, or find the routes that can deliver power into a point;
+  - with the right permission and your explicit request, reserve, confirm or withdraw a transmission request.
+- **Automatic reservation rules.** In PowerStation, a trader can set a rule that requests transmission as soon as capacity becomes available on a path. You can list your rules and turn a rule on or off.
+- **Wholesale power prices.** Grid operators publish a wholesale price for each point on their grid every hour. This price is the locational marginal price (LMP). You can get hourly day-ahead and real-time prices for PJM, MISO, SPP, ERCOT, CAISO, NYISO and ISO New England, and for Ontario (IESO) border points, or their daily and monthly averages.
+- **Your company's deal book (read only).** You can search and read the power deals that your company records in PowerStation, check the book structure, and search schedules and e-tags. An e-tag is the electronic record that schedules one power transfer between grid operators.
+- **Market intelligence from FERC filings.** Every seller that FERC regulates reports each power sale in its Electric Quarterly Report (EQR), and the reports are public. You can search sellers and contracts, summarize sale and capacity prices, find who buys power at a delivery point, find companies new to a region, and search public requests for proposals (RFPs).
+- **Support.** You can raise a PowerStation support ticket from the chat.
 
 ## Sign-in
 
@@ -93,7 +104,7 @@ Your client registers itself with PowerStation (OAuth 2.1 with PKCE). There is n
 
 ## Safety
 
-Tools that change data are marked, so the assistant asks before it acts. A transmission reservation is a real market action on OASIS; the assistant previews it and repeats the details back before it submits. Read-only tools never change anything.
+Tools that change data are marked, so the assistant asks before it acts. A transmission reservation is a real request to a transmission provider; the assistant previews it and repeats the details back before it submits. Read-only tools never change anything.
 
 ## Try it on Glama
 

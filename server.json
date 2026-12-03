@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.powerstationplatform/powerstation",
   "title": "PowerStation Platform",
-  "description": "OASIS transmission data and TSR actions, LMP prices, deals and FERC EQR data for energy traders.",
-  "version": "1.0.1",
+  "description": "Transmission capacity, reservations, power prices, deals, e-tags and FERC data for energy traders.",
+  "version": "1.0.2",
   "websiteUrl": "https://www.powerstationplatform.com/crystalball/mcp-server",
   "repository": {
     "url": "https://github.com/Power-Station-Platform/powerstation-plugin",
@@ -13,7 +13,9 @@
     {
       "src": "https://raw.githubusercontent.com/Power-Station-Platform/powerstation-plugin/main/assets/logo.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [

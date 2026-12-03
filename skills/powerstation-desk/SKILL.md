@@ -1,6 +1,6 @@
 ---
 name: powerstation-desk
-description: How to answer energy trading desk questions with the PowerStation tools - transmission holdings, available capacity, competitor activity on a path, LMP prices, deals and e-tags, FERC EQR buyers and sellers. Use when the user asks about OASIS transmission, TSRs, ATC, power prices, e-tags, deals or FERC market data.
+description: How to answer energy trading desk questions with the PowerStation tools - transmission holdings, available capacity, competitor activity on a path, LMP prices, deals and e-tags, FERC EQR buyers and sellers. Use when the user asks about transmission requests (TSRs), available transfer capability (ATC), power prices, e-tags, deals or FERC market data.
 ---
 
 # Answering desk questions with PowerStation
@@ -17,7 +17,7 @@ description: How to answer energy trading desk questions with the PowerStation t
 
 ## Actions that change data
 
-`reserve_transmission`, `confirm_tsr`, `withdraw_tsr` and `manage_trigger` act on real OASIS requests under the signed-in user. Call one only when the user asked for that specific action in this conversation. Preview first, repeat the provider, path, MW, times and price back to the user, and wait for a clear yes.
+`reserve_transmission`, `confirm_tsr`, `withdraw_tsr` and `manage_trigger` act on real transmission requests under the signed-in user. Call one only when the user asked for that specific action in this conversation. Preview first, repeat the provider, path, MW, times and price back to the user, and wait for a clear yes.
 
 ## When a tool cannot help
 

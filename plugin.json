@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "powerstation",
   "displayName": "PowerStation",
-  "description": "Live transmission (OASIS), power price, deal, e-tag and FERC market data for energy traders, schedulers and originators, with your own PowerStation sign-in.",
+  "description": "Transmission capacity and reservations, wholesale power prices (LMPs), your deals and e-tags, and FERC power sales data for North American power markets, with your own PowerStation sign-in.",
   "version": "1.0.0",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
@@ -22,10 +22,10 @@
     "energy",
     "power trading",
     "transmission",
-    "OASIS",
     "LMP",
     "FERC",
     "e-tag",
-    "scheduling"
+    "scheduling",
+    "energy data"
   ]
 }

@@ -9,16 +9,13 @@
     {
       "name": "powerstation",
       "source": "./",
-      "description": "Live OASIS transmission, power prices (LMPs), deals, e-tags and FERC EQR market data for energy traders, with your own PowerStation sign-in.",
+      "description": "Transmission capacity and reservations, wholesale power prices (LMPs), your deals and e-tags, and FERC power sales data for North American power markets, with your own PowerStation sign-in.",
       "category": "data",
       "relevance": {
         "topic": "power market data",
         "signals": {
           "hosts": [
             "mcp.powerstationplatform.com",
-            "www.oasis.oati.com",
-            "oasis.oati.com",
-            "oasis.caiso.com",
             "api.pjm.com",
             "dataminer2.pjm.com",
             "api.misoenergy.org",
@@ -31,7 +28,10 @@
               "pattern": "\\b(gridstatus|catalystcoop\\.pudl|pyiso)\\b"
             }
           ],
-          "filesRead": ["**/*oasis*", "**/*eqr*", "**/*lmp*"]
+          "filesRead": [
+            "**/*eqr*",
+            "**/*lmp*"
+          ]
         }
       }
     }
