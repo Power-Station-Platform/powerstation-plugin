@@ -2,7 +2,7 @@
 
 PowerStation is software for energy traders, schedulers and originators in the North American wholesale power markets. The PowerStation MCP server lets your AI assistant answer from live PowerStation data, as you and within your own PowerStation permissions.
 
-This repository holds the connection details and the PowerStation plugin for Google Antigravity. The server itself is hosted by PowerStation; there is nothing to install or run.
+This repository holds the connection details and the PowerStation plugin for Claude Code and Google Antigravity. The server itself is hosted by PowerStation; there is nothing to install or run.
 
 **Server URL:** `https://mcp.powerstationplatform.com/mcp`
 
@@ -23,7 +23,7 @@ Some tools are free with an account. Others need a PowerStation subscription (Pr
 | Client | How |
 | --- | --- |
 | **Claude** (claude.ai, Claude Desktop) | Settings > Connectors > Add custom connector. Paste the server URL. |
-| **Claude Code** | `claude mcp add --transport http powerstation https://mcp.powerstationplatform.com/mcp` |
+| **Claude Code** | Install the plugin (below). It adds the server and a skill that tells Claude which PowerStation tool to use. Or add the server only: `claude mcp add --transport http powerstation https://mcp.powerstationplatform.com/mcp` |
 | **Google Antigravity** | Install this repository as a plugin, or add the server URL to `mcp_config.json`. |
 | **VS Code** (GitHub Copilot) | Click the "Install in VS Code" button above. |
 | **Cursor** | Click the "Add to Cursor" button above. |
@@ -39,6 +39,36 @@ For clients that read an `mcp.json` file:
       "url": "https://mcp.powerstationplatform.com/mcp"
     }
   }
+}
+```
+
+## Install in Claude Code
+
+Run this in Claude Code:
+
+```
+/plugin install powerstation --marketplace Power-Station-Platform/powerstation-plugin
+```
+
+On Claude Code versions before 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add Power-Station-Platform/powerstation-plugin
+/plugin install powerstation@powerstation-platform
+```
+
+The plugin adds the PowerStation MCP server and the `powerstation-desk` skill. The skill tells Claude which tool answers a desk question and that it must preview and confirm any transmission action before it submits it. The plugin runs no local code; it connects only to `mcp.powerstationplatform.com`.
+
+**For company administrators:** to make Claude Code suggest PowerStation to your developers when their work touches OASIS, ISO price or FERC data, add this marketplace to your managed settings:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "powerstation-platform": {
+      "source": { "source": "github", "repo": "Power-Station-Platform/powerstation-plugin" }
+    }
+  },
+  "pluginSuggestionMarketplaces": ["powerstation-platform"]
 }
 ```
 

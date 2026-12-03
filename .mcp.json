@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "powerstation": {
+      "type": "http",
+      "url": "https://mcp.powerstationplatform.com/mcp"
+    }
+  }
+}

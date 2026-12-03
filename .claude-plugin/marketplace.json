@@ -1,0 +1,39 @@
+{
+  "name": "powerstation-platform",
+  "description": "PowerStation plugins for Claude Code: software for energy traders.",
+  "owner": {
+    "name": "Power Systems Operations, Inc.",
+    "email": "support@powersysops.com"
+  },
+  "plugins": [
+    {
+      "name": "powerstation",
+      "source": "./",
+      "description": "Live OASIS transmission, power prices (LMPs), deals, e-tags and FERC EQR market data for energy traders, with your own PowerStation sign-in.",
+      "category": "data",
+      "relevance": {
+        "topic": "power market data",
+        "signals": {
+          "hosts": [
+            "mcp.powerstationplatform.com",
+            "www.oasis.oati.com",
+            "oasis.oati.com",
+            "oasis.caiso.com",
+            "api.pjm.com",
+            "dataminer2.pjm.com",
+            "api.misoenergy.org",
+            "api.ercot.com",
+            "eqrreportviewer.ferc.gov"
+          ],
+          "manifestDeps": [
+            {
+              "file": "[/\\\\](requirements[^/\\\\]*\\.txt|pyproject\\.toml|Pipfile)$",
+              "pattern": "\\b(gridstatus|catalystcoop\\.pudl|pyiso)\\b"
+            }
+          ],
+          "filesRead": ["**/*oasis*", "**/*eqr*", "**/*lmp*"]
+        }
+      }
+    }
+  ]
+}

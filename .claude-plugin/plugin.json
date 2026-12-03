@@ -1,0 +1,20 @@
+{
+  "name": "powerstation",
+  "displayName": "PowerStation",
+  "version": "1.0.0",
+  "description": "Live OASIS transmission, power prices (LMPs), deals, e-tags and FERC EQR market data for energy traders, schedulers and originators, with your own PowerStation sign-in.",
+  "author": {
+    "name": "Power Systems Operations, Inc.",
+    "email": "support@powersysops.com",
+    "url": "https://www.powerstationplatform.com"
+  },
+  "homepage": "https://www.powerstationplatform.com/crystalball/mcp-server",
+  "repository": "https://github.com/Power-Station-Platform/powerstation-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["energy", "power-trading", "transmission", "oasis", "lmp", "ferc", "eqr", "e-tag", "scheduling", "power-markets"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.powerstationplatform.com/crystalball/mcp-server",
+  "supportUrl": "https://www.powerstationplatform.com/crystalball/mcp-server#getting-help",
+  "privacyPolicyUrl": "https://www.termsfeed.com/live/f1ac739e-1c87-4c6c-b87f-88f99e969b7c",
+  "network": { "hosts": ["mcp.powerstationplatform.com"] }
+}
