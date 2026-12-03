@@ -108,3 +108,5 @@ The [PowerStation connector page on Glama](https://glama.ai/mcp/connectors/com.p
 
 - Privacy policy: https://www.termsfeed.com/live/f1ac739e-1c87-4c6c-b87f-88f99e969b7c
 - Support: support@powersysops.com, or ask the assistant to raise a support ticket.
+- Questions and ideas: [Discussions](https://github.com/Power-Station-Platform/powerstation-plugin/discussions).
+- Free power-market data sources and tools: [Awesome Power Market Data](https://github.com/Power-Station-Platform/awesome-power-market-data).
