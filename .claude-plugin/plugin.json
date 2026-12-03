@@ -11,10 +11,20 @@
   "homepage": "https://www.powerstationplatform.com/crystalball/mcp-server",
   "repository": "https://github.com/Power-Station-Platform/powerstation-plugin",
   "license": "Apache-2.0",
-  "keywords": ["energy", "power-trading", "transmission", "oasis", "lmp", "ferc", "eqr", "e-tag", "scheduling", "power-markets"],
-  "icon": "./assets/logo.png",
+  "keywords": [
+    "energy",
+    "power-trading",
+    "transmission",
+    "oasis",
+    "lmp",
+    "ferc",
+    "eqr",
+    "e-tag",
+    "scheduling",
+    "power-markets"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.powerstationplatform.com/crystalball/mcp-server",
   "supportUrl": "https://www.powerstationplatform.com/crystalball/mcp-server#getting-help",
-  "privacyPolicyUrl": "https://www.termsfeed.com/live/f1ac739e-1c87-4c6c-b87f-88f99e969b7c",
-  "network": { "hosts": ["mcp.powerstationplatform.com"] }
+  "privacyPolicyUrl": "https://www.termsfeed.com/live/f1ac739e-1c87-4c6c-b87f-88f99e969b7c"
 }
