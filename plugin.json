@@ -3,8 +3,8 @@
   "name": "powerstation",
   "displayName": "PowerStation",
   "description": "Transmission capacity and reservations, wholesale power prices (LMPs), your deals and e-tags, and FERC power sales data for North American power markets, with your own PowerStation sign-in.",
-  "version": "1.0.0",
-  "logo": "assets/logo.png",
+  "version": "1.0.1",
+  "logo": ".claude-plugin/icon.png",
   "suggestedPrompts": [
     "Which of my transmission requests are confirmed for next week, and on which paths?",
     "What was the average on-peak day-ahead LMP at SP15 last month?",

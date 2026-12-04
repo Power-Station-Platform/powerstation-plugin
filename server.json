@@ -3,7 +3,7 @@
   "name": "com.powerstationplatform/powerstation",
   "title": "PowerStation Platform",
   "description": "Transmission capacity, reservations, power prices, deals, e-tags and FERC data for energy traders.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.powerstationplatform.com/crystalball/mcp-server",
   "repository": {
     "url": "https://github.com/Power-Station-Platform/powerstation-plugin",
@@ -11,7 +11,7 @@
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/Power-Station-Platform/powerstation-plugin/main/assets/logo.png",
+      "src": "https://raw.githubusercontent.com/Power-Station-Platform/powerstation-plugin/main/.claude-plugin/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

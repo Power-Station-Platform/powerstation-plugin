@@ -1,7 +1,7 @@
 {
   "name": "powerstation",
   "displayName": "PowerStation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Transmission capacity and reservations, wholesale power prices (LMPs), your deals and e-tags, and FERC power sales data for North American power markets, with your own PowerStation sign-in.",
   "author": {
     "name": "Power Systems Operations, Inc.",
