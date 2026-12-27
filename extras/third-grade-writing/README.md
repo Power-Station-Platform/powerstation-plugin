@@ -4,7 +4,7 @@ AI agents can do hard analysis and then explain it in a way nobody can follow. E
 
 This skill teaches the agent the writing techniques that schools teach between second and eighth grade:
 
-- Say the point first, with its "because".
+- Find the one thing that matters, and say it first with its "because".
 - Glue each sentence to the next with because, so, therefore and but.
 - After a piece of evidence, say what it shows.
 - Run the "why test" on every sentence.
