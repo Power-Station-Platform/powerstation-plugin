@@ -110,6 +110,10 @@ Tools that change data are marked, so the assistant asks before it acts. A trans
 
 The [PowerStation connector page on Glama](https://glama.ai/mcp/connectors/com.powerstationplatform/powerstation) lets you browse the server's tools and check its quality score before you add it to your client.
 
+## Extra: a writing skill for AI agents
+
+[Third grade writing](extras/third-grade-writing/) is a free skill that makes an AI agent explain its work so a person understands it on the first read: the point first with its "because", glue words between sentences, and the "why test". It is separate from the plugin.
+
 ## Learn more
 
 - Documentation: https://www.powerstationplatform.com/crystalball/mcp-server
